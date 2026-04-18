@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Undangan Pernikahan Digital</title>
+    <title>Undangan Pernikahan Digital | Yuza & Anhar</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
@@ -16,9 +16,17 @@
         Your browser does not support the audio element.
     </audio>
 
+    <!-- Animated Butterflies (Global) -->
+    <div class="butterfly-overlay">
+        <img src="images/Butterfly Blue Sticker - Butterfly Blue Transparent - Discover & Share GIFs.gif" class="butterfly-gif fly-1" alt="Butterfly">
+        <img src="images/Butterfly Blue Sticker - Butterfly Blue Transparent - Discover & Share GIFs.gif" class="butterfly-gif fly-2" alt="Butterfly">
+        <img src="images/Butterfly Blue Sticker - Butterfly Blue Transparent - Discover & Share GIFs.gif" class="butterfly-gif fly-3" alt="Butterfly">
+    </div>
+
     <div id="cover-page" class="cover-page active">
         <img src="images/properti.jpg" class="cover-flower top-left" alt="decor">
         <img src="images/properti1.jpg" class="cover-flower bottom-right" alt="decor">
+        
         <div class="cover-content fade-in">
             <p class="greeting">The Wedding Of</p>
             <h1 class="names-main">yuza & anhar</h1>
@@ -33,7 +41,7 @@
                 <i class="fas fa-envelope-open-text"></i> Buka Undangan
             </button>
         </div>
-        </div>
+    </div>
 
     <div id="main-content" class="main-content hidden">
         
@@ -44,40 +52,40 @@
             <i id="music-icon" class="fas fa-volume-up"></i>
         </div>
 
-        <section id="home" class="section fade-in-scroll">
+        <section id="home" class="section reveal reveal-up">
             <h2 class="section-title names-main">yuza & anhar</h2>
             <p class="section-subtitle">Kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami.</p>
-            <div class="home-couple-photos">
-                <img src="images/nikah.png" alt="Foto anhar" class="home-photo photo-yuza fade-in-scroll">
+            <div class="home-couple-photos reveal reveal-zoom">
+                <img src="images/nikah.png" alt="Foto anhar" class="home-photo photo-yuza">
             </div>
-            <div class="countdown-container">
+            <div class="countdown-container reveal reveal-up">
                 <div class="countdown-item"><span id="days">00</span><p>Hari</p></div>
                 <div class="countdown-item"><span id="hours">00</span><p>Jam</p></div>
                 <div class="countdown-item"><span id="minutes">00</span><p>Menit</p></div>
                 <div class="countdown-item"><span id="seconds">00</span><p>Detik</p></div>
             </div>
             
-            <a href="#" class="button-action">Simpan Tanggal</a>
+            <a href="#" class="button-action reveal reveal-up">Simpan Tanggal</a>
         </section>
 
-        <section id="mempelai" class="section fade-in-scroll">
+        <section id="mempelai" class="section reveal reveal-up">
             <div class="glass-wrapper">
                 <h2 class="section-title">Mempelai</h2>
                 <p class="section-subtitle">Dengan memohon Rahmat & Ridho Allah SWT</p>
 
                 <div class="couple-info">
-                    <div class="groom">
+                    <div class="groom reveal reveal-left">
                         <img src="images/cowok.jpg" alt="Foto anhar" class="profile-pic">
                         <h3 class="names-sub">muhammad anhar solihin</h3>
                         <p>Putra dari Bapak  & Ibu </p>
                         <a href="#" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
                     </div>
                     
-                    <div class="heart-separator">
+                    <div class="heart-separator reveal reveal-zoom">
                         <i class="fas fa-heart"></i>
                     </div>
 
-                    <div class="bride">
+                    <div class="bride reveal reveal-right">
                         <img src="images/cewek.jpg" alt="Foto yuza" class="profile-pic">
                         <h3 class="names-sub">layuza</h3>
                         <p>Putri dari Bapak  & Ibu </p>
@@ -86,10 +94,9 @@
                 </div>
             </div>
         </section>
-        <section id="quran" class="section fade-in-scroll">
+        
+        <section id="quran" class="section reveal reveal-zoom">
             <h2 class="section-title">Ayat Suci Al-Qur'an</h2>
-            <p class="section-subtitle">Dan di antara tanda-tanda kekuasaan-Nya ialah diciptakan-Nya untukmu pasangan hidup dari jenismu sendiri...</p>
-
             <div class="quran-container">
                 <p class="arabic-text">
                     وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
@@ -105,12 +112,12 @@
             </div>
         </section>
 
-        <section id="acara" class="section fade-in-scroll">
+        <section id="acara" class="section reveal reveal-up">
             <div class="glass-wrapper">
                 <h2 class="section-title">Detail Acara</h2>
 
             <div class="timeline">
-                <div class="timeline-item">
+                <div class="timeline-item reveal reveal-left">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <h3>Akad Nikah</h3>
@@ -119,7 +126,7 @@
                         <p class="location-detail">Masjid Agung Al-Falah</p>
                     </div>
                 </div>
-                <div class="timeline-item">
+                <div class="timeline-item reveal reveal-right">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <h3>Resepsi Pernikahan</h3>
@@ -130,42 +137,38 @@
                 </div>
             </div>
 
-            <div class="map-container">
+            <div class="map-container reveal reveal-zoom">
                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1583.568297753697!2d112.74867451433276!3d-7.255952796440597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7f91ff38c4c79%3A0x7d01f92e2b34a96e!2sSurabaya%20Plaza%20Hotel!5e0!3m2!1sid!2sid!4v1701168000000!5m2!1sid!2sid" allowfullscreen="" loading="lazy"></iframe>
             </div>
 
-            <a href="https://maps.app.goo.gl/XXXXX" target="_blank" class="button-action">Lihat Peta Lokasi</a>
+            <a href="https://maps.app.goo.gl/XXXXX" target="_blank" class="button-action reveal reveal-up">Lihat Peta Lokasi</a>
             </div>
         </section>
 
-        <section id="galeri" class="section fade-in-scroll">
+        <section id="galeri" class="section reveal reveal-up">
             <div class="glass-wrapper">
                 <h2 class="section-title">Galeri Foto</h2>
             <div class="gallery">
-                
-                <img src="images/pas a.jpg" alt="Foto 1" class="gallery-item">
-                <img src="images/pas b.jpg" alt="Foto 2" class="gallery-item">
-                <img src="images/pas c.jpg" alt="Foto 3" class="gallery-item">
-                <img src="images/pas d.jpg" alt="Foto 4" class="gallery-item">
-                <img src="images/pas e.jpg" alt="Foto 1" class="gallery-item">
-                <img src="images/pas f.jpg" alt="Foto 2" class="gallery-item">
-                <img src="images/pas g.jpg" alt="Foto 3" class="gallery-item">
-                <img src="images/pas h.jpg" alt="Foto 4" class="gallery-item">
-                <img src="images/pas i.jpg" alt="Foto 3" class="gallery-item">
-                <img src="images/pas j.jpg" alt="Foto 4" class="gallery-item">
+                <img src="images/pas a.jpg" alt="Foto 1" class="gallery-item reveal reveal-zoom">
+                <img src="images/pas b.jpg" alt="Foto 2" class="gallery-item reveal reveal-zoom">
+                <img src="images/pas c.jpg" alt="Foto 3" class="gallery-item reveal reveal-zoom">
+                <img src="images/pas d.jpg" alt="Foto 4" class="gallery-item reveal reveal-zoom">
+                <img src="images/pas e.jpg" alt="Foto 1" class="gallery-item reveal reveal-zoom">
+                <img src="images/pas f.jpg" alt="Foto 2" class="gallery-item reveal reveal-zoom">
+                <img src="images/pas g.jpg" alt="Foto 3" class="gallery-item reveal reveal-zoom">
+                <img src="images/pas h.jpg" alt="Foto 4" class="gallery-item reveal reveal-zoom">
+                <img src="images/pas i.jpg" alt="Foto 3" class="gallery-item reveal reveal-zoom">
+                <img src="images/pas j.jpg" alt="Foto 4" class="gallery-item reveal reveal-zoom">
             </div>
             
-            <a href="#" class="button-action">Video Pre-Wedding</a>
+            <a href="#" class="button-action reveal reveal-up">Video Pre-Wedding</a>
             </div>
         </section>
         
-        <section id="guestbook" class="section fade-in-scroll">
+        <section id="guestbook" class="section reveal reveal-up">
             <h2 class="section-title">Buku Tamu & Doa</h2>
-            <p class="section-subtitle">Berikan ucapan terbaik dan konfirmasi kehadiran Anda.</p>
-
-            <div class="e-gift-container">
+            <div class="e-gift-container reveal reveal-zoom">
                 <h3>Kirim Hadiah (E-Gift)</h3>
-                <p>Tanpa mengurangi rasa hormat, bagi yang ingin mengirimkan tanda kasih.</p>
                 <div class="account-details">
                     <p>Bank Mandiri: 1234567890 (A.N. layuza)</p>
                     <button class="copy-btn" data-clipboard-text="1234567890">Salin No. Rek</button>
@@ -174,11 +177,10 @@
                 </div>
             </div>
 
-            <form id="guestbook-form" action="#" method="POST">
+            <form id="guestbook-form" class="reveal reveal-up" action="#" method="POST">
                 <h3>Kirim Ucapan & RSVP</h3>
                 <input type="text" name="name" placeholder="Nama Anda" required>
                 <textarea name="message" placeholder="Tuliskan ucapan & doa terbaik..." required></textarea>
-                
                 <div class="rsvp-status">
                     <label>Konfirmasi Kehadiran:</label>
                     <input type="radio" id="hadir" name="status" value="Hadir" required>
@@ -186,13 +188,8 @@
                     <input type="radio" id="tidak-hadir" name="status" value="Tidak Hadir">
                     <label for="tidak-hadir">Tidak Hadir</label>
                 </div>
-                
                 <button type="submit" class="button-action">Kirim Ucapan</button>
             </form>
-
-            <div class="ucapan-list">
-                <p>Ucapan terbaru dari tamu akan dimuat...</p>
-            </div>
         </section>
 
         <footer>

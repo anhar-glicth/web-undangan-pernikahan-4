@@ -85,26 +85,23 @@ updateCountdown();
 
 
 // --- 4. Observer untuk Animasi Scroll ---
-const sections = document.querySelectorAll('.fade-in-scroll');
+const revealElements = document.querySelectorAll('.reveal');
 
 const observerOptions = {
-    root: null, // viewport
-    threshold: 0.1 // 10% dari section terlihat
+    root: null,
+    threshold: 0.15 // Sedikit lebih tinggi agar animasi terasa pas
 };
 
 const observer = new IntersectionObserver((entries, observer) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             entry.target.classList.add('visible');
-            // observer.unobserve(entry.target); // Hapus jika hanya ingin animasi sekali
-        } else {
-             entry.target.classList.remove('visible'); // Tambahkan jika ingin animasi berulang
         }
     });
 }, observerOptions);
 
-sections.forEach(section => {
-    observer.observe(section);
+revealElements.forEach(el => {
+    observer.observe(el);
 });
 
 // --- 5. Logika Navbar Active State ---
